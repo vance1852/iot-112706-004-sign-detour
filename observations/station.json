@@ -1,0 +1,83 @@
+{
+  "id": "canal-detour",
+  "entries": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "exits": [
+    "OUT",
+    "NORTH"
+  ],
+  "edges": [
+    [
+      "e1",
+      "E1",
+      "J1"
+    ],
+    [
+      "e2",
+      "E2",
+      "J1"
+    ],
+    [
+      "e3",
+      "E3",
+      "J2"
+    ],
+    [
+      "old",
+      "J1",
+      "OUT"
+    ],
+    [
+      "cross",
+      "J1",
+      "J2"
+    ],
+    [
+      "back",
+      "J2",
+      "J1"
+    ],
+    [
+      "north",
+      "J2",
+      "NORTH"
+    ]
+  ],
+  "boards": {
+    "B1": {
+      "atomic": "screen",
+      "faces": [
+        "E1:in",
+        "E2:in"
+      ],
+      "hold_s": 45,
+      "default_faces": {
+        "E1:in": "staff",
+        "E2:in": "staff"
+      }
+    },
+    "B2": {
+      "atomic": "face",
+      "faces": [
+        "J1:e1",
+        "J1:e2",
+        "J1:back"
+      ],
+      "hold_s": 30,
+      "default_faces": null
+    },
+    "B3": {
+      "atomic": "screen",
+      "faces": [
+        "J2:e3",
+        "J2:cross"
+      ],
+      "hold_s": 30,
+      "default_faces": null
+    }
+  },
+  "initial_closed": []
+}

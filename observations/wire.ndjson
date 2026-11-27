@@ -1,0 +1,18 @@
+{"cursor": 1, "at": 0, "source": "B1", "kind": "display", "fields": {"board": "B1", "ver": "old", "faces": {"E1:in": "e1", "E2:in": "e2"}, "at_s": 0}}
+{"cursor": 2, "at": 0, "source": "B2", "kind": "display", "fields": {"board": "B2", "ver": "old", "faces": {"J1:e1": "old", "J1:e2": "old", "J1:back": "old"}, "at_s": 0}}
+{"cursor": 3, "at": 0, "source": "B3", "kind": "display", "fields": {"board": "B3", "ver": "old", "faces": {"J2:e3": "north", "J2:cross": "back"}, "at_s": 0}}
+{"cursor": 4, "at": 10, "source": "traffic", "kind": "entered", "fields": {"entry": "E1", "direction": "e1", "group": "g1", "at_s": 10}}
+{"cursor": 5, "at": 12, "source": "traffic", "kind": "entered", "fields": {"entry": "E2", "direction": "e2", "group": "g2", "at_s": 12}}
+{"cursor": 6, "at": 20, "source": "staff", "kind": "plan", "fields": {"ref": "detour-42", "faces": {"J1:e1": "cross", "J1:e2": "cross", "J1:back": "staff", "J2:cross": "north"}, "starts_s": 70}}
+{"cursor": 7, "at": 24, "source": "B2", "kind": "receipt", "fields": {"board": "B2", "ref": "detour-42", "stage": "received"}}
+{"cursor": 8, "at": 27, "source": "B2", "kind": "display", "fields": {"board": "B2", "ver": "detour-42", "faces": {"J1:e1": "cross"}, "at_s": 27}}
+{"cursor": 9, "at": 31, "source": "staff", "kind": "road", "fields": {"edge": "old", "open": false, "at_s": 30}}
+{"cursor": 10, "at": 32, "source": "B2", "kind": "link", "fields": {"board": "B2", "up": false, "at_s": 32}}
+{"cursor": 11, "at": 35, "source": "B3", "kind": "display", "fields": {"board": "B3", "ver": "detour-42", "faces": {"J2:e3": "north", "J2:cross": "north"}, "at_s": 35}}
+{"cursor": 12, "at": 42, "source": "B1", "kind": "display", "fields": {"board": "B1", "ver": "wait", "faces": {"E1:in": "e1", "E2:in": "staff"}, "at_s": 42}}
+{"cursor": 13, "at": 48, "source": "traffic", "kind": "departed", "fields": {"group": "g1", "exit": "NORTH", "at_s": 47}}
+{"cursor": 14, "at": 74, "source": "B2", "kind": "display", "fields": {"board": "B2", "ver": "old", "faces": {"J1:e1": "old"}, "at_s": 1}}
+{"cursor": 15, "at": 79, "source": "B2", "kind": "link", "fields": {"board": "B2", "up": true, "at_s": 79}}
+{"cursor": 16, "at": 80, "source": "B2", "kind": "display", "fields": {"board": "B2", "ver": "detour-42", "faces": {"J1:e1": "cross", "J1:e2": "cross", "J1:back": "staff"}, "at_s": 80}}
+{"cursor": 17, "at": 83, "source": "B1", "kind": "display", "fields": {"board": "B1", "ver": "detour-42", "faces": {"E1:in": "e1", "E2:in": "e2"}, "at_s": 83}}
+{"cursor": 18, "at": 90, "source": "traffic", "kind": "departed", "fields": {"group": "g2", "exit": "NORTH", "at_s": 88}}
